@@ -119,22 +119,11 @@ Currently focused on improving practical skills in:
 
 ---
 
-# 📈 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh-zeroshade\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-zeroshade\&layout=compact\&theme=tokyonight)
-
-</div>
-
----
 
 # 🌐 Connect With Me
 
 * 💼 LinkedIn: [https://linkedin.com/in/harsh-pathak-zeroshade](https://www.linkedin.com/in/harsh-pathak-zeroshade/)
-* 🧑‍💻 GitHub: [https://github.com/YOUR_USERNAME](https://github.com/harsh-zeroshade)
+* 🧑‍💻 GitHub: [https://github.com/harsh-zeroshade](https://github.com/harsh-zeroshade)
 * 📧 Email: [harsh.zeroshade@gmail.com](mailto:harsh.zeroshade@gmail.com)
 
 ---
