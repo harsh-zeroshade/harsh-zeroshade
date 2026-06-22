@@ -2,9 +2,11 @@
 
 <div align="center">
 
-### 🚀 Web Developer → Cybersecurity & Application Security
+### 🚀 AI-Assisted Full Stack Developer | Web Application Penetration Tester
 
-🔐 Web Application Security • 🛡️ VAPT • ⚡ API Security • 🌐 Secure Development
+🔐 Web Application Security • 🛡️ OWASP Top 10 • ⚡ API Security • 🤖 AI-Assisted Development
+
+[Portfolio](https://harsh-zeroshade.netlify.app) • [LinkedIn](https://linkedin.com/in/harsh-pathak-zeroshade) • [GitHub](https://github.com/harsh-zeroshade)
 
 </div>
 
@@ -12,122 +14,167 @@
 
 # 💫 About Me
 
-I'm a Web Developer transitioning into Cybersecurity with a strong focus on:
+I'm an **AI-Assisted Full Stack Developer and Web Application Penetration Tester** passionate about building secure, scalable, and high-performance web applications.
 
-* Web Application Security
-* Penetration Testing (VAPT)
+I have hands-on experience designing, developing, testing, and securing production-grade applications using modern technologies including **React.js, Next.js, Laravel, Node.js, Express.js, MySQL, MongoDB, Three.js, and WordPress**.
+
+My background combines **software engineering** with **application security**, allowing me to identify vulnerabilities early and implement secure development practices throughout the SDLC.
+
+### What I Do
+
+* Build full-stack web applications
+* Develop and secure REST APIs
+* Perform Web Application Penetration Testing
+* Identify and remediate OWASP Top 10 vulnerabilities
+* Implement secure authentication and authorization systems
+* Integrate AI tools and LLM APIs to accelerate development
+
+### Security Focus Areas
+
+* SQL Injection (SQLi)
+* Cross-Site Scripting (XSS)
+* Cross-Site Request Forgery (CSRF)
+* Insecure Direct Object References (IDOR)
+* Broken Authentication
+* Access Control Testing
 * API Security
-* Application Security Engineering
-* Secure Development Practices
-
-I have hands-on experience building and understanding modern web applications using React.js, Laravel, WordPress, Node.js, Express.js, Tailwind CSS, and Bootstrap.
-
-My development background helps me understand:
-
-* application architecture
-* authentication flows
-* APIs
-* backend logic
-* attack surfaces
-* security misconfigurations
-
-Currently focused on improving practical skills in:
-
-* OWASP Top 10
-* Burp Suite
-* API Security Testing
-* Web Pentesting
-* SIEM Basics
-* Secure Application Design
+* Secure Code Review
 
 ---
 
 # 🛠️ Tech Stack
 
-## 💻 Web Development
+## 💻 Full Stack Development
 
+### Frontend
+
+* React.js
+* Next.js
+* JavaScript (ES6+)
 * HTML5
 * CSS3
-* JavaScript
-* React.js
 * Tailwind CSS
 * Bootstrap
+* Three.js
+
+### Backend
+
 * Laravel
-* WordPress
+* PHP
 * Node.js
 * Express.js
 
+### Database
+
+* MySQL
+* MongoDB
+
+### CMS
+
+* WordPress
+
+### APIs & Authentication
+
+* REST APIs
+* JWT Authentication
+* Session Management
+* Bcrypt Password Hashing
+
 ---
 
-## 🔐 Cybersecurity & Security Testing
+# 🔐 Application Security
 
-* Web Application Pentesting
+* Web Application Penetration Testing
 * API Security Testing
-* VAPT
-* OWASP Top 10
-* Authentication Testing
+* Secure Authentication
 * Authorization Testing
+* OWASP Top 10 Remediation
+* Secure SDLC
+* Security Code Review
 * Vulnerability Assessment
-* Security Research
 
 ---
 
-## ⚙️ Security Tools
+# ⚙️ Security & Development Tools
+
+### Security
 
 * Burp Suite
-* Nmap
-* Postman
 * OWASP ZAP
-* Browser DevTools
+* Nmap
+* Nessus
+* Metasploit
+* Postman
+
+### Development
+
+* Git
+* GitHub
+* VS Code
 * Linux
-* Git & GitHub
+
+### AI-Assisted Development
+
+* GitHub Copilot
+* Claude API
+* LLM Integrations
+* Prompt Engineering
 
 ---
 
-# 📚 Currently Learning
+# 📚 Currently Exploring
 
-* Advanced Web Application Security
-* API Pentesting
+* Advanced Web Application Pentesting
+* API Security Testing
 * JWT & OAuth Security
-* SIEM Fundamentals
-* Secure SDLC
 * Application Security Engineering
+* DevSecOps
+* Security Automation
+* AI-Powered Security Workflows
 
 ---
 
-# 🚀 Goals
+# 🚀 Professional Goals
 
-✅ Become a skilled Application Security Engineer
+✅ Advance into Application Security Engineering
 
-✅ Build strong expertise in Web Pentesting & API Security
+✅ Deepen expertise in Web Application & API Security
 
-✅ Contribute to Security Research & Open Source
+✅ Contribute to Security Research and Open Source
 
-✅ Learn modern AppSec workflows and secure development practices
+✅ Build secure, scalable, and AI-powered applications
+
+✅ Bridge the gap between Software Engineering and Application Security
 
 ---
 
 # 🔥 Areas of Interest
 
-* Web Security
+* Application Security (AppSec)
+* Web Application Security
 * API Security
-* Bug Bounty
 * Secure Coding
-* Threat Detection
+* AI-Assisted Development
 * DevSecOps
-* Application Security
+* Vulnerability Research
+* Offensive Security
 
 ---
-
 
 # 🌐 Connect With Me
 
-* 💼 LinkedIn: [https://linkedin.com/in/harsh-pathak-zeroshade](https://www.linkedin.com/in/harsh-pathak-zeroshade/)
-* 🧑‍💻 GitHub: [https://github.com/harsh-zeroshade](https://github.com/harsh-zeroshade)
-* 📧 Email: [harsh.zeroshade@gmail.com](mailto:harsh.zeroshade@gmail.com)
+💼 LinkedIn: https://linkedin.com/in/harsh-pathak-zeroshade
+
+🌍 Portfolio: https://harsh-zeroshade.netlify.app
+
+🧑‍💻 GitHub: https://github.com/harsh-zeroshade
+
+📧 Email: [harsh.zeroshade@gmail.com](mailto:harsh.zeroshade@gmail.com)
 
 ---
 
-# ✨ Quote
+# ✨ Philosophy
 
-> “Understand how systems work. Then learn how to secure them.”
+> Build fast. Build smart. Build secure.
+
+> Security is most effective when it's part of development, not an afterthought.
